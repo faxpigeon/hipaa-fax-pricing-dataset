@@ -36,3 +36,6 @@ fax-plus,Fax.Plus,Basic,false,8.99,6.99,200,1,,,1,0.1,2026-12-11,https://www.fax
 fax-plus,Fax.Plus,Premium,false,17.99,13.99,500,1,,,1,0.07,2026-12-11,https://www.fax.plus/pricing,https://www.fax.plus/hipaa-compliant-fax
 fax-plus,Fax.Plus,Business,false,34.99,27.99,1000,5,,,5,0.05,2026-12-11,https://www.fax.plus/pricing,https://www.fax.plus/hipaa-compliant-fax
 fax-plus,Fax.Plus,Enterprise,true,99.99,79.99,4000,,0,0,,0.03,2026-12-11,https://www.fax.plus/pricing,https://www.fax.plus/hipaa-compliant-fax
+metrofax,MetroFax,Essential,false,11.95,9.96,550,5,,,5,0.03,2026-12-19,https://www.metrofax.com/pricing,https://www.metrofax.com/terms-of-service
+metrofax,MetroFax,Best Value,false,14.95,12.46,1050,5,,,5,0.03,2026-12-19,https://www.metrofax.com/pricing,https://www.metrofax.com/terms-of-service
+metrofax,MetroFax,Professional,false,37.95,31.63,3000,5,,,5,0.03,2026-12-19,https://www.metrofax.com/pricing,https://www.metrofax.com/terms-of-service

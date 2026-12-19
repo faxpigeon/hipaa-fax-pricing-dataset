@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HIPAA Online Fax Pricing &amp; BAA Dataset (Open Data Explorer)</title>
+  <meta name="description" content="Source-verified open dataset (CC-BY-4.0) comparing US HIPAA online fax pricing, BAA eligibility, user seat fees and overages across major providers." />
+  <link rel="canonical" href="https://faxpigeon.github.io/hipaa-fax-pricing-dataset/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "HIPAA Online Fax Pricing and BAA Dataset",
+    "alternateName": "US HIPAA Online Fax Pricing and Business Associate Agreement Comparison Dataset",
+    "description": "Source-verified open dataset comparing published US pricing, page allowances, user seat limits, overage rates and Business Associate Agreement (BAA) eligibility across major HIPAA-compliant and non-HIPAA online fax providers.",
+    "url": "https://faxpigeon.github.io/hipaa-fax-pricing-dataset/",
+    "sameAs": "https://github.com/faxpigeon/hipaa-fax-pricing-dataset",
+    "version": "1.1.0",
+    "dateModified": "2026-12-19",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "isAccessibleForFree": true,
+    "keywords": ["HIPAA", "online fax", "BAA", "Business Associate Agreement", "healthcare IT", "SaaS pricing", "telehealth"],
+    "creator": {
+      "@type": "Organization",
+      "name": "Fax Pigeon LLC",
+      "url": "https://faxpigeon.com"
+    },
+    "variableMeasured": [
+      "monthly_usd",
+      "annual_monthly_usd",
+      "included_pages_per_month",
+      "included_seats",
+      "extra_seat_monthly_usd",
+      "extra_seat_annual_usd",
+      "overage_per_page_usd",
+      "baa_included"
+    ],
+    "distribution": [
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://raw.githubusercontent.com/faxpigeon/hipaa-fax-pricing-dataset/main/data/hipaa-fax-pricing.csv"
+      },
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://raw.githubusercontent.com/faxpigeon/hipaa-fax-pricing-dataset/main/data/hipaa-fax-pricing.json"
+      },
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "application/x-ndjson",
+        "contentUrl": "https://raw.githubusercontent.com/faxpigeon/hipaa-fax-pricing-dataset/main/data/hipaa-fax-pricing.jsonl"
+      },
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://raw.githubusercontent.com/faxpigeon/hipaa-fax-pricing-dataset/main/data/baa-eligibility-index.csv"
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg: #ffffff; --fg: #111827; --muted: #4b5563; --border: #e5e7eb; --card: #f9fafb; --accent: #0f172a; --green: #065f46; --green-bg: #ecfdf5; --red: #991b1b; --red-bg: #fef2f2; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--fg); background: var(--bg); line-height: 1.55; }
+    main { max-width: 980px; margin: 0 auto; padding: 36px 20px 64px; }
+    h1 { font-size: 1.9rem; margin: 0 0 8px; letter-spacing: -0.02em; }
+    h2 { font-size: 1.25rem; margin: 32px 0 12px; }
+    p.lead { color: var(--muted); margin: 0 0 20px; max-width: 78ch; }
+    .meta { display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.88rem; margin-bottom: 24px; }
+    .meta a { color: var(--accent); text-decoration: none; border: 1px solid var(--border); padding: 5px 10px; border-radius: 6px; background: var(--card); }
+    .meta a:hover { border-color: #9ca3af; }
+    .controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; padding: 16px; background: var(--card); border: 1px solid var(--border); border-radius: 10px; margin-bottom: 18px; }
+    label { display: flex; flex-direction: column; font-size: 0.84rem; font-weight: 600; color: var(--muted); gap: 6px; }
+    input[type="number"], select { padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 0.95rem; background: #fff; color: var(--fg); }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: var(--card); font-weight: 600; white-space: nowrap; }
+    tr:last-child td { border-bottom: none; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .pill { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.78rem; font-weight: 600; }
+    .pill-yes { background: var(--green-bg); color: var(--green); }
+    .pill-no { background: var(--red-bg); color: var(--red); }
+    .note { font-size: 0.84rem; color: var(--muted); margin-top: 10px; }
+    footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--border); font-size: 0.85rem; color: var(--muted); }
+    footer a { color: var(--fg); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>HIPAA Online Fax Pricing &amp; BAA Dataset</h1>
+    <p class="lead">
+      Source-verified open dataset (CC-BY-4.0) comparing published US online fax pricing, Business Associate Agreement (BAA) eligibility, seat fees and per-page overages. Runs 100% client-side from the repository JSON files.
+    </p>
+    <div class="meta">
+      <a href="https://github.com/faxpigeon/hipaa-fax-pricing-dataset">GitHub Repository</a>
+      <a href="https://raw.githubusercontent.com/faxpigeon/hipaa-fax-pricing-dataset/main/data/hipaa-fax-pricing.csv">Download CSV</a>
+      <a href="https://raw.githubusercontent.com/faxpigeon/hipaa-fax-pricing-dataset/main/data/hipaa-fax-pricing.json">Download JSON</a>
+      <a href="https://raw.githubusercontent.com/faxpigeon/hipaa-fax-pricing-dataset/main/data/hipaa-fax-pricing.jsonl">Download JSONL</a>
+      <a href="https://raw.githubusercontent.com/faxpigeon/hipaa-fax-pricing-dataset/main/data/baa-eligibility-index.csv">BAA Eligibility CSV</a>
+    </div>
+
+    <h2>Interactive Total Cost of Ownership (TCO) Estimator</h2>
+    <div class="controls">
+      <label>Team Users (Seats)
+        <input id="seats" type="number" min="1" max="100" value="5" />
+      </label>
+      <label>Monthly Pages (Send + Receive)
+        <input id="pages" type="number" min="1" max="20000" step="50" value="500" />
+      </label>
+      <label>Billing Cycle
+        <select id="billing">
+          <option value="annual" selected>Annual (effective USD/mo)</option>
+          <option value="monthly">Month-to-Month (USD/mo)</option>
+        </select>
+      </label>
+      <label>Compliance Filter
+        <select id="baaOnly">
+          <option value="true" selected>HIPAA BAA Required</option>
+          <option value="false">Show All Plans (incl. Non-BAA)</option>
+        </select>
+      </label>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Vendor</th>
+            <th>Lowest-Cost Matching Plan</th>
+            <th class="num">Total / mo</th>
+            <th class="num">Base / mo</th>
+            <th class="num">Extra Seats / mo</th>
+            <th class="num">Overage / mo</th>
+            <th>Source</th>
+          </tr>
+        </thead>
+        <tbody id="tco-body"><tr><td colspan="7">Loading dataset...</td></tr></tbody>
+      </table>
+    </div>
+    <p class="note">Computes each provider's cheapest eligible self-serve tier including seat add-ons and per-page overages. Minute-billed providers (such as FAXAGE) appear in the BAA Eligibility Index below.</p>
+
+    <h2>HIPAA BAA Eligibility Index (11 US Online Fax Providers)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Provider</th>
+            <th>Self-Serve BAA</th>
+            <th>Billing Unit</th>
+            <th>Min BAA Plan</th>
+            <th class="num">Min BAA / mo</th>
+            <th>Policy Notes &amp; Official Sources</th>
+          </tr>
+        </thead>
+        <tbody id="baa-body"><tr><td colspan="6">Loading BAA index...</td></tr></tbody>
+      </table>
+    </div>
+
+    <footer>
+      Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC-BY-4.0</a>.
+      Maintained by <a href="https://faxpigeon.com">Fax Pigeon</a> (disclosure: Fax Pigeon is one of the providers tracked in this dataset; every row links directly to official vendor pricing and HIPAA pages and pull requests with updated official sources are welcome).
+      Related open-source tools: <a href="https://github.com/faxpigeon/t30-fax-codes">t30-fax-codes</a>,
+      <a href="https://github.com/faxpigeon/hipaa-fax-cover-sheet">hipaa-fax-cover-sheet</a> and
+      <a href="https://faxpigeon.com/fax-test">Free Fax Test Line (1-877-329-3210)</a>.
+    </footer>
+  </main>
+
+  <script>
+    const fmt = (n) => `$${Number(n).toFixed(2)}`;
+    const escHtml = (val) =>
+      String(val ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    const safeUrl = (url) => {
+      const s = String(url ?? '').trim();
+      return /^https:\/\//i.test(s) ? escHtml(s) : '#';
+    };
+    let dataset = null;
+
+    function evalPlan(plan, { pages, seats, billing }) {
+      let seatAddon = 0;
+      if (plan.includedSeats !== null && seats > plan.includedSeats) {
+        if (plan.maxSelfServeSeats != null && seats > plan.maxSelfServeSeats) return null;
+        const extra = seats - plan.includedSeats;
+        if (billing === 'annual' && plan.extraSeatAnnualUsd != null) seatAddon = (extra * plan.extraSeatAnnualUsd) / 12;
+        else if (plan.extraSeatMonthlyUsd != null) seatAddon = extra * plan.extraSeatMonthlyUsd;
+        else return null;
+      }
+      const extraPages = Math.max(0, pages - plan.includedPagesPerMonth);
+      let overage = 0;
+      if (extraPages > 0) {
+        if (plan.overagePerPageUsd == null) return null;
+        overage = extraPages * plan.overagePerPageUsd;
+      }
+      const usesAnnual = billing === 'annual' && plan.annualMonthlyUsd != null;
+      const base = usesAnnual ? plan.annualMonthlyUsd : plan.monthlyUsd;
+      return {
+        planName: plan.name,
+        baaIncluded: plan.baaIncluded,
+        billingApplied: usesAnnual ? 'annual' : 'monthly',
+        base,
+        seatAddon,
+        overage,
+        total: Math.round((base + seatAddon + overage) * 100) / 100,
+      };
+    }
+
+    function renderTco() {
+      if (!dataset) return;
+      const seats = Math.max(1, parseInt(document.getElementById('seats').value, 10) || 1);
+      const pages = Math.max(1, parseInt(document.getElementById('pages').value, 10) || 1);
+      const billing = document.getElementById('billing').value;
+      const baaOnly = document.getElementById('baaOnly').value === 'true';
+
+      const rows = [];
+      for (const v of dataset.vendors) {
+        const eligible = v.plans.filter((p) => !baaOnly || p.baaIncluded);
+        if (!eligible.length) continue;
+        let best = null;
+        for (const p of eligible) {
+          const res = evalPlan(p, { pages, seats, billing });
+          if (res && (!best || res.total < best.total)) best = res;
+        }
+        rows.push({ v, best });
+      }
+      rows.sort((a, b) => {
+        if (a.best && b.best) return a.best.total - b.best.total;
+        if (a.best) return -1;
+        if (b.best) return 1;
+        return a.v.name.localeCompare(b.v.name);
+      });
+
+      const tbody = document.getElementById('tco-body');
+      tbody.innerHTML = rows.map(({ v, best }) => {
+        const vName = escHtml(v.name);
+        const pUrl = safeUrl(v.pricingUrl);
+        const hUrl = safeUrl(v.hipaaUrl);
+        if (!best) {
+          return `<tr><td><strong>${vName}</strong></td><td>No matching self-serve tier (${seats} users / ${pages.toLocaleString()} pages)</td><td class="num">Quote / N/A</td><td class="num">-</td><td class="num">-</td><td class="num">-</td><td><a href="${pUrl}" target="_blank" rel="noopener">Pricing</a></td></tr>`;
+        }
+        const tag = !best.baaIncluded ? ' <span class="pill pill-no">No BAA</span>' : '';
+        const modeNote = billing === 'annual' && best.billingApplied === 'monthly' ? ' (monthly only)' : '';
+        return `<tr><td><strong>${vName}</strong></td><td>${escHtml(best.planName)}${tag}</td><td class="num"><strong>${fmt(best.total)}</strong>${modeNote}</td><td class="num">${fmt(best.base)}</td><td class="num">${fmt(best.seatAddon)}</td><td class="num">${fmt(best.overage)}</td><td><a href="${pUrl}" target="_blank" rel="noopener">Pricing</a> · <a href="${hUrl}" target="_blank" rel="noopener">HIPAA</a></td></tr>`;
+      }).join('');
+    }
+
+    function renderBaa(indexData) {
+      const tbody = document.getElementById('baa-body');
+      tbody.innerHTML = indexData.providers.map((p) => {
+        const pill = p.baaAvailableSelfServe
+          ? '<span class="pill pill-yes">Yes</span>'
+          : '<span class="pill pill-no">No</span>';
+        const price = p.minBaaAnnualMonthlyUsd != null
+          ? `${fmt(p.minBaaAnnualMonthlyUsd)}/mo ann. (${fmt(p.minBaaMonthlyUsd)} mo.)`
+          : (p.minBaaMonthlyUsd != null ? `${fmt(p.minBaaMonthlyUsd)}/mo` : 'n/a');
+        return `<tr><td><strong>${escHtml(p.name)}</strong></td><td>${pill}</td><td>${escHtml(p.billingUnit)}</td><td>${escHtml(p.minBaaPlan || 'None')}</td><td class="num">${escHtml(price)}</td><td>${escHtml(p.notes)} (<a href="${safeUrl(p.pricingUrl)}" target="_blank" rel="noopener">Pricing</a>, <a href="${safeUrl(p.hipaaUrl)}" target="_blank" rel="noopener">Terms/HIPAA</a>)</td></tr>`;
+      }).join('');
+    }
+
+    Promise.all([
+      fetch('./data/hipaa-fax-pricing.json').then((r) => {
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        return r.json();
+      }),
+      fetch('./data/baa-eligibility-index.json').then((r) => {
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        return r.json();
+      }),
+    ])
+      .then(([pricing, baa]) => {
+        dataset = pricing;
+        renderTco();
+        renderBaa(baa);
+      })
+      .catch(() => {
+        document.getElementById('tco-body').innerHTML =
+          '<tr><td colspan="7">Unable to load dataset JSON. Download directly from the GitHub links above.</td></tr>';
+        document.getElementById('baa-body').innerHTML =
+          '<tr><td colspan="6">Unable to load BAA index JSON. Download directly from the GitHub links above.</td></tr>';
+      });
+
+    for (const id of ['seats', 'pages', 'billing', 'baaOnly']) {
+      document.getElementById(id).addEventListener('input', renderTco);
+      document.getElementById(id).addEventListener('change', renderTco);
+    }
+  </script>
+</body>
+</html>

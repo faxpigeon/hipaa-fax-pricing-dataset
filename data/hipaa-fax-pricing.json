@@ -1,6 +1,6 @@
 {
-  "datasetVersion": "1.0.0",
-  "verifiedOn": "2026-12-11",
+  "datasetVersion": "1.1.0",
+  "verifiedOn": "2026-12-19",
   "currency": "USD",
   "methodology": "Self-serve published plan rates verified directly on each vendor's official pricing and HIPAA pages. Non-BAA consumer or entry plans are included with baaIncluded=false for transparency so researchers can distinguish advertised starting prices from the true minimum price of a plan that includes a signed HIPAA Business Associate Agreement (BAA). Promotional first-month discounts and quote-only enterprise tiers are excluded. includedSeats=null indicates unlimited users or no published per-user cap; overagePerPageUsd=null indicates no self-serve per-page overage option; extraSeatMonthlyUsd is USD/month and extraSeatAnnualUsd is USD/year for incremental seats past includedSeats (null where multi-user tiers are sold only as fixed license bundles).",
   "vendors": [
@@ -116,6 +116,20 @@
         { "name": "Premium", "baaIncluded": false, "monthlyUsd": 17.99, "annualMonthlyUsd": 13.99, "includedPagesPerMonth": 500, "includedSeats": 1, "extraSeatMonthlyUsd": null, "extraSeatAnnualUsd": null, "maxSelfServeSeats": 1, "overagePerPageUsd": 0.07 },
         { "name": "Business", "baaIncluded": false, "monthlyUsd": 34.99, "annualMonthlyUsd": 27.99, "includedPagesPerMonth": 1000, "includedSeats": 5, "extraSeatMonthlyUsd": null, "extraSeatAnnualUsd": null, "maxSelfServeSeats": 5, "overagePerPageUsd": 0.05 },
         { "name": "Enterprise", "baaIncluded": true, "monthlyUsd": 99.99, "annualMonthlyUsd": 79.99, "includedPagesPerMonth": 4000, "includedSeats": null, "extraSeatMonthlyUsd": 0, "extraSeatAnnualUsd": 0, "maxSelfServeSeats": null, "overagePerPageUsd": 0.03 }
+      ]
+    },
+    {
+      "id": "metrofax",
+      "name": "MetroFax",
+      "website": "https://www.metrofax.com",
+      "pricingUrl": "https://www.metrofax.com/pricing",
+      "hipaaUrl": "https://www.metrofax.com/terms-of-service",
+      "baaPolicy": "Does not offer a HIPAA BAA on standard plans. The MetroFax Terms of Service explicitly prohibit using the service to store Protected Health Information (PHI).",
+      "verifiedOn": "2026-12-19",
+      "plans": [
+        { "name": "Essential", "baaIncluded": false, "monthlyUsd": 11.95, "annualMonthlyUsd": 9.96, "includedPagesPerMonth": 550, "includedSeats": 5, "extraSeatMonthlyUsd": null, "extraSeatAnnualUsd": null, "maxSelfServeSeats": 5, "overagePerPageUsd": 0.03 },
+        { "name": "Best Value", "baaIncluded": false, "monthlyUsd": 14.95, "annualMonthlyUsd": 12.46, "includedPagesPerMonth": 1050, "includedSeats": 5, "extraSeatMonthlyUsd": null, "extraSeatAnnualUsd": null, "maxSelfServeSeats": 5, "overagePerPageUsd": 0.03 },
+        { "name": "Professional", "baaIncluded": false, "monthlyUsd": 37.95, "annualMonthlyUsd": 31.63, "includedPagesPerMonth": 3000, "includedSeats": 5, "extraSeatMonthlyUsd": null, "extraSeatAnnualUsd": null, "maxSelfServeSeats": 5, "overagePerPageUsd": 0.03 }
       ]
     }
   ]

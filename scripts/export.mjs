@@ -1,10 +1,11 @@
 #!/usr/bin/env node
-import { readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const src = JSON.parse(readFileSync(join(ROOT, 'data/hipaa-fax-pricing.json'), 'utf8'));
+const baaIndex = JSON.parse(readFileSync(join(ROOT, 'data/baa-eligibility-index.json'), 'utf8'));
 
 const COLUMNS = [
   'vendor_id',
@@ -22,6 +23,21 @@ const COLUMNS = [
   'verified_on',
   'pricing_url',
   'hipaa_url',
+];
+
+const BAA_COLUMNS = [
+  'provider_id',
+  'provider_name',
+  'baa_available_self_serve',
+  'baa_method',
+  'billing_unit',
+  'min_baa_plan',
+  'min_baa_monthly_usd',
+  'min_baa_annual_monthly_usd',
+  'verified_on',
+  'pricing_url',
+  'hipaa_url',
+  'notes',
 ];
 
 function csvCell(val) {
@@ -61,6 +77,35 @@ const csv = [
 
 const jsonl = flatRows.map((row) => JSON.stringify(row)).join('\n') + '\n';
 
+const baaRows = baaIndex.providers.map((p) => ({
+  provider_id: p.id,
+  provider_name: p.name,
+  baa_available_self_serve: p.baaAvailableSelfServe,
+  baa_method: p.baaMethod,
+  billing_unit: p.billingUnit,
+  min_baa_plan: p.minBaaPlan,
+  min_baa_monthly_usd: p.minBaaMonthlyUsd,
+  min_baa_annual_monthly_usd: p.minBaaAnnualMonthlyUsd,
+  verified_on: p.verifiedOn,
+  pricing_url: p.pricingUrl,
+  hipaa_url: p.hipaaUrl,
+  notes: p.notes,
+}));
+
+const baaCsv = [
+  BAA_COLUMNS.join(','),
+  ...baaRows.map((row) => BAA_COLUMNS.map((c) => csvCell(row[c])).join(',')),
+].join('\n') + '\n';
+
 writeFileSync(join(ROOT, 'data/hipaa-fax-pricing.csv'), csv, 'utf8');
 writeFileSync(join(ROOT, 'data/hipaa-fax-pricing.jsonl'), jsonl, 'utf8');
-console.log(`Exported ${flatRows.length} plan rows across ${src.vendors.length} vendors to CSV and JSONL.`);
+writeFileSync(join(ROOT, 'data/baa-eligibility-index.csv'), baaCsv, 'utf8');
+
+// Sync static JSON copies into docs/data for the GitHub Pages explorer
+mkdirSync(join(ROOT, 'docs/data'), { recursive: true });
+writeFileSync(join(ROOT, 'docs/data/hipaa-fax-pricing.json'), readFileSync(join(ROOT, 'data/hipaa-fax-pricing.json')));
+writeFileSync(join(ROOT, 'docs/data/baa-eligibility-index.json'), readFileSync(join(ROOT, 'data/baa-eligibility-index.json')));
+
+console.log(
+  `Exported ${flatRows.length} plan rows across ${src.vendors.length} vendors and ${baaRows.length} BAA eligibility rows.`,
+);

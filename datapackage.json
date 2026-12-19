@@ -1,0 +1,67 @@
+{
+  "profile": "tabular-data-package",
+  "name": "hipaa-fax-pricing-dataset",
+  "title": "HIPAA Online Fax Pricing and BAA Dataset",
+  "description": "Source-verified open dataset comparing published US HIPAA online fax pricing, page allowances, user seat limits, overage rates and Business Associate Agreement (BAA) eligibility across major providers.",
+  "version": "1.1.0",
+  "homepage": "https://github.com/faxpigeon/hipaa-fax-pricing-dataset",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "keywords": ["hipaa", "fax", "baa", "healthcare", "saas-pricing", "open-data"],
+  "resources": [
+    {
+      "name": "hipaa-fax-pricing",
+      "path": "data/hipaa-fax-pricing.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "vendor_id", "type": "string" },
+          { "name": "vendor_name", "type": "string" },
+          { "name": "plan_name", "type": "string" },
+          { "name": "baa_included", "type": "boolean" },
+          { "name": "monthly_usd", "type": "number" },
+          { "name": "annual_monthly_usd", "type": "number" },
+          { "name": "included_pages_per_month", "type": "integer" },
+          { "name": "included_seats", "type": "integer" },
+          { "name": "extra_seat_monthly_usd", "type": "number" },
+          { "name": "extra_seat_annual_usd", "type": "number" },
+          { "name": "max_self_serve_seats", "type": "integer" },
+          { "name": "overage_per_page_usd", "type": "number" },
+          { "name": "verified_on", "type": "date" },
+          { "name": "pricing_url", "type": "string", "format": "uri" },
+          { "name": "hipaa_url", "type": "string", "format": "uri" }
+        ]
+      }
+    },
+    {
+      "name": "baa-eligibility-index",
+      "path": "data/baa-eligibility-index.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "provider_id", "type": "string" },
+          { "name": "provider_name", "type": "string" },
+          { "name": "baa_available_self_serve", "type": "boolean" },
+          { "name": "baa_method", "type": "string" },
+          { "name": "billing_unit", "type": "string" },
+          { "name": "min_baa_plan", "type": "string" },
+          { "name": "min_baa_monthly_usd", "type": "number" },
+          { "name": "min_baa_annual_monthly_usd", "type": "number" },
+          { "name": "verified_on", "type": "date" },
+          { "name": "pricing_url", "type": "string", "format": "uri" },
+          { "name": "hipaa_url", "type": "string", "format": "uri" },
+          { "name": "notes", "type": "string" }
+        ]
+      }
+    }
+  ]
+}

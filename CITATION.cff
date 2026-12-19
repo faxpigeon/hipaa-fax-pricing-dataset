@@ -11,7 +11,7 @@ authors:
 repository-code: "https://github.com/faxpigeon/hipaa-fax-pricing-dataset"
 url: "https://github.com/faxpigeon/hipaa-fax-pricing-dataset"
 license: CC-BY-4.0
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-19"
 keywords:
   - hipaa

@@ -1,0 +1,26 @@
+name: Vendor Price or BAA Update
+description: Report a published pricing, page limit, seat fee or HIPAA BAA policy change for an online fax provider.
+title: "[Data Update] "
+labels: ["data-update"]
+body:
+  - type: input
+    id: vendor
+    attributes:
+      label: Provider name
+      placeholder: e.g. SRFax, WestFax, eFax
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Official pricing or HIPAA page URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What changed?
+      description: Include the plan name, old value, new value and date verified.
+    validations:
+      required: true
