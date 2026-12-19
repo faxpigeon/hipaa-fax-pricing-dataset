@@ -1,0 +1,122 @@
+{
+  "datasetVersion": "1.0.0",
+  "verifiedOn": "2026-12-11",
+  "currency": "USD",
+  "methodology": "Self-serve published plan rates verified directly on each vendor's official pricing and HIPAA pages. Non-BAA consumer or entry plans are included with baaIncluded=false for transparency so researchers can distinguish advertised starting prices from the true minimum price of a plan that includes a signed HIPAA Business Associate Agreement (BAA). Promotional first-month discounts and quote-only enterprise tiers are excluded. includedSeats=null indicates unlimited users or no published per-user cap; overagePerPageUsd=null indicates no self-serve per-page overage option; extraSeatMonthlyUsd is USD/month and extraSeatAnnualUsd is USD/year for incremental seats past includedSeats (null where multi-user tiers are sold only as fixed license bundles).",
+  "vendors": [
+    {
+      "id": "fax-pigeon",
+      "name": "Fax Pigeon",
+      "website": "https://faxpigeon.com",
+      "pricingUrl": "https://faxpigeon.com/pricing",
+      "hipaaUrl": "https://faxpigeon.com/hipaa",
+      "baaPolicy": "Electronically signed HIPAA BAA included on every paid plan and free evaluation send; unlimited team members on a shared inbox.",
+      "verifiedOn": "2026-12-11",
+      "plans": [
+        { "name": "Basic", "baaIncluded": true, "monthlyUsd": 5.99, "annualMonthlyUsd": 4.99, "includedPagesPerMonth": 200, "includedSeats": null, "extraSeatMonthlyUsd": 0, "extraSeatAnnualUsd": 0, "maxSelfServeSeats": null, "overagePerPageUsd": 0.1 },
+        { "name": "Standard", "baaIncluded": true, "monthlyUsd": 11.99, "annualMonthlyUsd": 9.99, "includedPagesPerMonth": 500, "includedSeats": null, "extraSeatMonthlyUsd": 0, "extraSeatAnnualUsd": 0, "maxSelfServeSeats": null, "overagePerPageUsd": 0.05 },
+        { "name": "Plus", "baaIncluded": true, "monthlyUsd": 17.99, "annualMonthlyUsd": 16.99, "includedPagesPerMonth": 1000, "includedSeats": null, "extraSeatMonthlyUsd": 0, "extraSeatAnnualUsd": 0, "maxSelfServeSeats": null, "overagePerPageUsd": 0.04 },
+        { "name": "Pro", "baaIncluded": true, "monthlyUsd": 33.99, "annualMonthlyUsd": 29.99, "includedPagesPerMonth": 2000, "includedSeats": null, "extraSeatMonthlyUsd": 0, "extraSeatAnnualUsd": 0, "maxSelfServeSeats": null, "overagePerPageUsd": 0.035 },
+        { "name": "Premium", "baaIncluded": true, "monthlyUsd": 59.99, "annualMonthlyUsd": 49.99, "includedPagesPerMonth": 5000, "includedSeats": null, "extraSeatMonthlyUsd": 0, "extraSeatAnnualUsd": 0, "maxSelfServeSeats": null, "overagePerPageUsd": 0.03 },
+        { "name": "Max", "baaIncluded": true, "monthlyUsd": 191.99, "annualMonthlyUsd": 159.99, "includedPagesPerMonth": 10000, "includedSeats": null, "extraSeatMonthlyUsd": 0, "extraSeatAnnualUsd": 0, "maxSelfServeSeats": null, "overagePerPageUsd": 0.02 }
+      ]
+    },
+    {
+      "id": "srfax",
+      "name": "SRFax",
+      "website": "https://www.srfax.com",
+      "pricingUrl": "https://www.srfax.com/fax-plans/healthcare-solutions/",
+      "hipaaUrl": "https://www.srfax.com/more/security-privacy/",
+      "baaPolicy": "Signed HIPAA BAA available on request on all Healthcare plans; multiple user accounts included.",
+      "verifiedOn": "2026-12-11",
+      "plans": [
+        { "name": "Healthcare Lite", "baaIncluded": true, "monthlyUsd": 12.6, "annualMonthlyUsd": 10.7, "includedPagesPerMonth": 200, "includedSeats": null, "extraSeatMonthlyUsd": 0, "extraSeatAnnualUsd": 0, "maxSelfServeSeats": null, "overagePerPageUsd": 0.05 },
+        { "name": "Healthcare Basic", "baaIncluded": true, "monthlyUsd": 16.05, "annualMonthlyUsd": 13.65, "includedPagesPerMonth": 500, "includedSeats": null, "extraSeatMonthlyUsd": 0, "extraSeatAnnualUsd": 0, "maxSelfServeSeats": null, "overagePerPageUsd": 0.05 },
+        { "name": "Healthcare Basic Plus", "baaIncluded": true, "monthlyUsd": 22.95, "annualMonthlyUsd": 19.5, "includedPagesPerMonth": 800, "includedSeats": null, "extraSeatMonthlyUsd": 0, "extraSeatAnnualUsd": 0, "maxSelfServeSeats": null, "overagePerPageUsd": 0.05 },
+        { "name": "Healthcare Standard", "baaIncluded": true, "monthlyUsd": 41.35, "annualMonthlyUsd": 35.15, "includedPagesPerMonth": 1500, "includedSeats": null, "extraSeatMonthlyUsd": 0, "extraSeatAnnualUsd": 0, "maxSelfServeSeats": null, "overagePerPageUsd": 0.05 },
+        { "name": "Healthcare Standard Plus", "baaIncluded": true, "monthlyUsd": 68.95, "annualMonthlyUsd": 58.6, "includedPagesPerMonth": 2500, "includedSeats": null, "extraSeatMonthlyUsd": 0, "extraSeatAnnualUsd": 0, "maxSelfServeSeats": null, "overagePerPageUsd": 0.05 },
+        { "name": "Healthcare Professional", "baaIncluded": true, "monthlyUsd": 137.9, "annualMonthlyUsd": 117.2, "includedPagesPerMonth": 5000, "includedSeats": null, "extraSeatMonthlyUsd": 0, "extraSeatAnnualUsd": 0, "maxSelfServeSeats": null, "overagePerPageUsd": 0.05 },
+        { "name": "Healthcare Professional Plus", "baaIncluded": true, "monthlyUsd": 275.75, "annualMonthlyUsd": 234.35, "includedPagesPerMonth": 10000, "includedSeats": null, "extraSeatMonthlyUsd": 0, "extraSeatAnnualUsd": 0, "maxSelfServeSeats": null, "overagePerPageUsd": 0.045 },
+        { "name": "Healthcare Professional Premium", "baaIncluded": true, "monthlyUsd": 551.55, "annualMonthlyUsd": 468.8, "includedPagesPerMonth": 20000, "includedSeats": null, "extraSeatMonthlyUsd": 0, "extraSeatAnnualUsd": 0, "maxSelfServeSeats": null, "overagePerPageUsd": 0.04 }
+      ]
+    },
+    {
+      "id": "westfax",
+      "name": "WestFax",
+      "website": "https://westfax.com",
+      "pricingUrl": "https://westfax.com/pricing",
+      "hipaaUrl": "https://westfax.com/security-compliance/hipaa.html",
+      "baaPolicy": "HIPAA compliant with signed BAA included starting on Solo; billed monthly with no published annual discount.",
+      "verifiedOn": "2026-12-11",
+      "plans": [
+        { "name": "Solo", "baaIncluded": true, "monthlyUsd": 14.99, "annualMonthlyUsd": null, "includedPagesPerMonth": 500, "includedSeats": 1, "extraSeatMonthlyUsd": null, "extraSeatAnnualUsd": null, "maxSelfServeSeats": 1, "overagePerPageUsd": 0.03 },
+        { "name": "Team", "baaIncluded": true, "monthlyUsd": 39.95, "annualMonthlyUsd": null, "includedPagesPerMonth": 1500, "includedSeats": 5, "extraSeatMonthlyUsd": null, "extraSeatAnnualUsd": null, "maxSelfServeSeats": 5, "overagePerPageUsd": 0.03 },
+        { "name": "Team 3,000", "baaIncluded": true, "monthlyUsd": 69.99, "annualMonthlyUsd": null, "includedPagesPerMonth": 3000, "includedSeats": 25, "extraSeatMonthlyUsd": null, "extraSeatAnnualUsd": null, "maxSelfServeSeats": 25, "overagePerPageUsd": 0.025 }
+      ]
+    },
+    {
+      "id": "ifax",
+      "name": "iFax",
+      "website": "https://www.ifaxapp.com",
+      "pricingUrl": "https://www.ifaxapp.com/pricing/",
+      "hipaaUrl": "https://www.ifaxapp.com/hipaa/business-associate-agreement-template/",
+      "baaPolicy": "Signed HIPAA BAA available on Plus and Pro plans (Basic excludes HIPAA/BAA). Plus includes 1 user; multi-user Pro tiers are sold in fixed license bundles (2, 3, 5, 10, 15, 20, 30, 50 and 100 licenses).",
+      "verifiedOn": "2026-12-11",
+      "plans": [
+        { "name": "Basic", "baaIncluded": false, "monthlyUsd": 14.99, "annualMonthlyUsd": 12.49, "includedPagesPerMonth": 200, "includedSeats": 1, "extraSeatMonthlyUsd": null, "extraSeatAnnualUsd": null, "maxSelfServeSeats": 1, "overagePerPageUsd": null },
+        { "name": "Plus", "baaIncluded": true, "monthlyUsd": 29.99, "annualMonthlyUsd": 24.99, "includedPagesPerMonth": 500, "includedSeats": 1, "extraSeatMonthlyUsd": null, "extraSeatAnnualUsd": null, "maxSelfServeSeats": 1, "overagePerPageUsd": null },
+        { "name": "Pro (1 license)", "baaIncluded": true, "monthlyUsd": 39.99, "annualMonthlyUsd": 33.33, "includedPagesPerMonth": 1000, "includedSeats": 1, "extraSeatMonthlyUsd": null, "extraSeatAnnualUsd": null, "maxSelfServeSeats": 100, "overagePerPageUsd": null },
+        { "name": "Pro (5 licenses)", "baaIncluded": true, "monthlyUsd": 111.99, "annualMonthlyUsd": 93.3, "includedPagesPerMonth": 1000, "includedSeats": 5, "extraSeatMonthlyUsd": null, "extraSeatAnnualUsd": null, "maxSelfServeSeats": 100, "overagePerPageUsd": null },
+        { "name": "Pro (10 licenses)", "baaIncluded": true, "monthlyUsd": 192.99, "annualMonthlyUsd": 160.76, "includedPagesPerMonth": 1000, "includedSeats": 10, "extraSeatMonthlyUsd": null, "extraSeatAnnualUsd": null, "maxSelfServeSeats": 100, "overagePerPageUsd": null },
+        { "name": "Pro 5,000 pages (1 license)", "baaIncluded": true, "monthlyUsd": 149.99, "annualMonthlyUsd": 125.0, "includedPagesPerMonth": 5000, "includedSeats": 1, "extraSeatMonthlyUsd": null, "extraSeatAnnualUsd": null, "maxSelfServeSeats": 100, "overagePerPageUsd": null },
+        { "name": "Pro 10,000 pages (1 license)", "baaIncluded": true, "monthlyUsd": 249.99, "annualMonthlyUsd": 208.33, "includedPagesPerMonth": 10000, "includedSeats": 1, "extraSeatMonthlyUsd": null, "extraSeatAnnualUsd": null, "maxSelfServeSeats": 100, "overagePerPageUsd": null }
+      ]
+    },
+    {
+      "id": "efax",
+      "name": "eFax",
+      "website": "https://www.efax.com",
+      "pricingUrl": "https://www.efax.com/pricing",
+      "hipaaUrl": "https://www.efax.com/hipaa-compliance",
+      "baaPolicy": "Signed HIPAA BAA included on Business (and quote-only Corporate) plans. eFax Personal does not include a BAA.",
+      "verifiedOn": "2026-12-11",
+      "plans": [
+        { "name": "Personal", "baaIncluded": false, "monthlyUsd": 18.99, "annualMonthlyUsd": 15.83, "includedPagesPerMonth": 200, "includedSeats": 1, "extraSeatMonthlyUsd": null, "extraSeatAnnualUsd": null, "maxSelfServeSeats": 1, "overagePerPageUsd": 0.1 },
+        { "name": "Business (500 pages)", "baaIncluded": true, "monthlyUsd": 39.99, "annualMonthlyUsd": 33.33, "includedPagesPerMonth": 500, "includedSeats": 5, "extraSeatMonthlyUsd": 10.0, "extraSeatAnnualUsd": 100.0, "maxSelfServeSeats": 99, "overagePerPageUsd": 0.07 },
+        { "name": "Business (1,000 pages)", "baaIncluded": true, "monthlyUsd": 64.99, "annualMonthlyUsd": 54.16, "includedPagesPerMonth": 1000, "includedSeats": 5, "extraSeatMonthlyUsd": 10.0, "extraSeatAnnualUsd": 100.0, "maxSelfServeSeats": 99, "overagePerPageUsd": 0.07 },
+        { "name": "Business (2,000 pages)", "baaIncluded": true, "monthlyUsd": 114.99, "annualMonthlyUsd": 95.83, "includedPagesPerMonth": 2000, "includedSeats": 5, "extraSeatMonthlyUsd": 10.0, "extraSeatAnnualUsd": 100.0, "maxSelfServeSeats": 99, "overagePerPageUsd": 0.07 },
+        { "name": "Business (5,000 pages)", "baaIncluded": true, "monthlyUsd": 197.49, "annualMonthlyUsd": 164.58, "includedPagesPerMonth": 5000, "includedSeats": 5, "extraSeatMonthlyUsd": 10.0, "extraSeatAnnualUsd": 100.0, "maxSelfServeSeats": 99, "overagePerPageUsd": 0.07 },
+        { "name": "Business (10,000 pages)", "baaIncluded": true, "monthlyUsd": 353.49, "annualMonthlyUsd": 294.58, "includedPagesPerMonth": 10000, "includedSeats": 5, "extraSeatMonthlyUsd": 10.0, "extraSeatAnnualUsd": 100.0, "maxSelfServeSeats": 99, "overagePerPageUsd": 0.07 }
+      ]
+    },
+    {
+      "id": "sfax",
+      "name": "Sfax",
+      "website": "https://www.scrypt.com/sfax/",
+      "pricingUrl": "https://www.scrypt.com/sfax/sign-up/",
+      "hipaaUrl": "https://sfax.scrypt.com/article/1459-business-associate-agreements",
+      "baaPolicy": "Sign-up cards list BAA Available starting on Plus and Contender (not printed on Standard); unlimited users included.",
+      "verifiedOn": "2026-11-23",
+      "plans": [
+        { "name": "Standard", "baaIncluded": false, "monthlyUsd": 37.0, "annualMonthlyUsd": 33.92, "includedPagesPerMonth": 350, "includedSeats": null, "extraSeatMonthlyUsd": 0, "extraSeatAnnualUsd": 0, "maxSelfServeSeats": null, "overagePerPageUsd": 0.1 },
+        { "name": "Plus", "baaIncluded": true, "monthlyUsd": 62.0, "annualMonthlyUsd": 56.83, "includedPagesPerMonth": 700, "includedSeats": null, "extraSeatMonthlyUsd": 0, "extraSeatAnnualUsd": 0, "maxSelfServeSeats": null, "overagePerPageUsd": 0.1 },
+        { "name": "Contender", "baaIncluded": true, "monthlyUsd": 125.0, "annualMonthlyUsd": 114.58, "includedPagesPerMonth": 1500, "includedSeats": null, "extraSeatMonthlyUsd": 0, "extraSeatAnnualUsd": 0, "maxSelfServeSeats": null, "overagePerPageUsd": 0.1 }
+      ]
+    },
+    {
+      "id": "fax-plus",
+      "name": "Fax.Plus",
+      "website": "https://www.fax.plus",
+      "pricingUrl": "https://www.fax.plus/pricing",
+      "hipaaUrl": "https://www.fax.plus/hipaa-compliant-fax",
+      "baaPolicy": "Signed HIPAA BAA available on Enterprise only; Basic, Premium and Business plans exclude HIPAA BAA coverage.",
+      "verifiedOn": "2026-12-11",
+      "plans": [
+        { "name": "Basic", "baaIncluded": false, "monthlyUsd": 8.99, "annualMonthlyUsd": 6.99, "includedPagesPerMonth": 200, "includedSeats": 1, "extraSeatMonthlyUsd": null, "extraSeatAnnualUsd": null, "maxSelfServeSeats": 1, "overagePerPageUsd": 0.1 },
+        { "name": "Premium", "baaIncluded": false, "monthlyUsd": 17.99, "annualMonthlyUsd": 13.99, "includedPagesPerMonth": 500, "includedSeats": 1, "extraSeatMonthlyUsd": null, "extraSeatAnnualUsd": null, "maxSelfServeSeats": 1, "overagePerPageUsd": 0.07 },
+        { "name": "Business", "baaIncluded": false, "monthlyUsd": 34.99, "annualMonthlyUsd": 27.99, "includedPagesPerMonth": 1000, "includedSeats": 5, "extraSeatMonthlyUsd": null, "extraSeatAnnualUsd": null, "maxSelfServeSeats": 5, "overagePerPageUsd": 0.05 },
+        { "name": "Enterprise", "baaIncluded": true, "monthlyUsd": 99.99, "annualMonthlyUsd": 79.99, "includedPagesPerMonth": 4000, "includedSeats": null, "extraSeatMonthlyUsd": 0, "extraSeatAnnualUsd": 0, "maxSelfServeSeats": null, "overagePerPageUsd": 0.03 }
+      ]
+    }
+  ]
+}

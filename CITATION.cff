@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "HIPAA Online Fax Pricing and BAA Dataset"
+message: "If you use this dataset in research, documentation or comparisons, please cite it as below."
+type: dataset
+authors:
+  - name: "Fax Pigeon LLC"
+    city: "Chicago"
+    region: "IL"
+    country: "US"
+    website: "https://faxpigeon.com"
+repository-code: "https://github.com/faxpigeon/hipaa-fax-pricing-dataset"
+url: "https://github.com/faxpigeon/hipaa-fax-pricing-dataset"
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-12-19"
+keywords:
+  - hipaa
+  - online-fax
+  - baa
+  - healthcare-it
+  - pricing-dataset
+  - compliance

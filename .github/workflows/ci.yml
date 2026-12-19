@@ -1,0 +1,20 @@
+name: Validate Dataset
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/validate.mjs
+      - name: Verify CSV and JSONL exports are clean
+        run: |
+          node scripts/export.mjs
+          git diff --exit-code data/hipaa-fax-pricing.csv data/hipaa-fax-pricing.jsonl
